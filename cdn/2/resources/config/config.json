@@ -1,0 +1,423 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Page"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "39.3%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "60.7%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_2",
+          "bbox": {
+            "left": "60.7%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "39.3%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_1": {
+      "content": {},
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": []
+    }
+  },
+  "exbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/master/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_1": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.21.0",
+      "label": "Map",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": false,
+          "canLocate": true,
+          "canCompass": true,
+          "canLayers": true,
+          "canBaseMap": true,
+          "canMeasure": true,
+          "canScaleBar": true,
+          "canSelect": false,
+          "canSelectState": false,
+          "canOverviewMap": true,
+          "canExtentNavigate": false,
+          "canFullScreen": true
+        },
+        "isUseCustomMapState": true,
+        "initialMapDataSourceID": "dataSource_1",
+        "initialMapState": {
+          "viewPoint": {
+            "rotation": 0,
+            "scale": 44372139.988052115,
+            "targetGeometry": {
+              "spatialReference": {
+                "latestWkid": 3857,
+                "wkid": 102100
+              },
+              "x": -8741564.917397082,
+              "y": 1631686.0373892114,
+              "z": -679.5689325276762
+            },
+            "camera": {
+              "position": {
+                "spatialReference": {
+                  "latestWkid": 3857,
+                  "wkid": 102100
+                },
+                "x": -8741564.917397082,
+                "y": 1593291.8342402577,
+                "z": 12844856.523985267
+              },
+              "heading": 0,
+              "tilt": 0.165900684351441
+            }
+          },
+          "extent": {
+            "spatialReference": {
+              "latestWkid": 3857,
+              "wkid": 102100
+            },
+            "xmin": -13698862.208319835,
+            "ymin": -3696656.974823468,
+            "xmax": -3784267.626474034,
+            "ymax": 6960016.796739324
+          },
+          "rotation": 0,
+          "viewType": "3d"
+        },
+        "scaleRange": {
+          "minScale": 112085215.6619662
+        },
+        "customLODs": null,
+        "layoutIndex": "custom-layout",
+        "preLayoutIndex": 1,
+        "showPopupUponSelection": false,
+        "popupDockPosition": "top-right",
+        "customLayoutPlacement": {
+          "leftTop": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [
+              "Search"
+            ],
+            "horizontalGroupChildren": [
+              "BaseMap",
+              "Layers",
+              "Measure"
+            ],
+            "verticalGroupChildren": []
+          },
+          "rightTop": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [
+              "ClearActionData"
+            ],
+            "horizontalGroupChildren": [
+              "FullScreen"
+            ],
+            "verticalGroupChildren": []
+          },
+          "rightBottom": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [
+              "Home"
+            ],
+            "horizontalGroupChildren": [],
+            "verticalGroupChildren": [
+              "Zoom",
+              "Compass",
+              "Locate"
+            ]
+          },
+          "leftBottom": {
+            "isCornerHorizontal": false,
+            "cornerGroupChildren": [],
+            "horizontalGroupChildren": [],
+            "verticalGroupChildren": []
+          }
+        }
+      },
+      "id": "widget_1",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_1"
+        }
+      },
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        },
+        {
+          "dataSourceId": "dataSource_2",
+          "mainDataSourceId": "dataSource_2"
+        }
+      ]
+    },
+    "widget_2": {
+      "uri": "widgets/mapillary-explorer/",
+      "version": "5.0.0",
+      "label": "Mapillary Explorer",
+      "config": {
+        "widgetLanguage": "auto",
+        "allowUserLanguageChoice": true,
+        "mapillaryAccessToken": "",
+        "turboModeOnly": true,
+        "coverageLayerAlwaysOn": true,
+        "hideCoverageCircles": false,
+        "turboCreator": "",
+        "turboDefaultStartDate": "",
+        "turboDefaultEndDate": "",
+        "turboDefaultIsPano": null,
+        "turboDefaultColorByDate": false,
+        "syncMapWithImage": true,
+        "syncMapPosition": "center",
+        "hideLegend": false,
+        "hideInfoBox": false,
+        "hideBearing": false,
+        "hideZoom": false,
+        "hideTurboFilter": false,
+        "hideImageDownload": false,
+        "hideTimeTravel": false,
+        "hideShareButton": false,
+        "hideSyncHeadingButton": false,
+        "hideCenterMapButton": false,
+        "hideCoverageAnalysis": false,
+        "enablePlaces": false,
+        "placesApiUrl": "",
+        "placesPortalTilesUrl": "",
+        "placesPortalQueryUrl": "",
+        "enableTrafficSigns": true,
+        "enableMapillaryObjects": true,
+        "renderMode": 1,
+        "transitionMode": 0,
+        "cameraX": 0.5,
+        "cameraY": 0.5,
+        "debugMode": false,
+        "fieldNoteCategories": [
+          "Missing Sign",
+          "Damaged Sign",
+          "Damaged Sidewalk",
+          "Pothole / Road Damage",
+          "Streetlight Failure",
+          "Illegal Encroachment",
+          "Other"
+        ],
+        "routingEngine": "world",
+        "routingAuthMode": "auto",
+        "routingApiKey": "",
+        "routingServiceUrl": "",
+        "osrmServerMode": "public",
+        "osrmServerUrl": "",
+        "enableSolar": false,
+        "enableElevationProfile": false,
+        "sharedFieldNotesEnabled": false,
+        "sharedFieldNotesUrl": "",
+        "sharedFieldNotesReadUrl": "",
+        "allowUserThemeChoice": true,
+        "hideMapFollowButton": true,
+        "coverageRoadEndpoint": ""
+      },
+      "id": "widget_2",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    }
+  },
+  "widgetsManifest": {},
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://gisibb.maps.arcgis.com"
+  },
+  "timestamp": 1795945213062,
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {}
+  },
+  "mainLocale": "en-us",
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "Community Map",
+      "itemId": "e64f06e8d912465a96f9ea9bfdb72676",
+      "portalUrl": "https://www.arcgis.com"
+    },
+    "dataSource_2": {
+      "id": "dataSource_2",
+      "type": "WEB_SCENE",
+      "sourceLabel": "OpenStreetMap Style",
+      "itemId": "1c071fcf8ff2448599b0547116e2de55",
+      "portalUrl": "https://www.arcgis.com"
+    }
+  },
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ],
+  "savedThemes": [
+    {
+      "id": "f4d93c2a_43e1_b2eb_1440_441ce5cbd67b",
+      "name": "Velvet-copy",
+      "uri": "themes/velvet/",
+      "customThemeOptions": {
+        "sys": {},
+        "comp": {
+          "Button": {
+            "root": {
+              "vars": {}
+            }
+          },
+          "Link": {
+            "root": {
+              "vars": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "customTheme": {},
+  "customThemeOptions": {},
+  "urlParams": {
+    "widgets": {
+      "widget_1": {
+        "isEnable": false
+      }
+    }
+  },
+  "appStateConfig": {
+    "allowRestoreState": false
+  }
+}
